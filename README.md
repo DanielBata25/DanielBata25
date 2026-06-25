@@ -5,7 +5,6 @@
 
 ## 🎯 **Sobre mí:**  
 - 🚀 Siempre en busca de nuevos retos y aprendizaje.  
-- 🎮 Apasionado por el desarrollo de videojuegos.  
 - 🛠️ Experimentando con nuevas herramientas y tecnologías.  
 - 📊 Interesado en bases de datos y estructuras eficientes.  
 
