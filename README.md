@@ -4,7 +4,7 @@
 
 Desarrollador en formación como Tecnólogo en Análisis y Desarrollo de Software, con experiencia académica y práctica en la construcción de aplicaciones web, móviles y backend. Mi proceso se ha enfocado en el desarrollo de soluciones organizadas, funcionales y escalables, aplicando buenas prácticas de programación, separación por capas, manejo de bases de datos, consumo de servicios y documentación técnica.
 
-A lo largo de mis proyectos he trabajado con tecnologías como **C#**, **.NET**, **TypeScript**, **Angular**, **Ionic**, **HTML**, **CSS**, **JavaScript**, **SQL**, **PostgreSQL**, **Docker** y herramientas orientadas al desarrollo, prueba y despliegue de software.
+A lo largo de mis proyectos he trabajado con tecnologías como **C#**, **.NET**, **TypeScript**, **Angular**, **Ionic**, **HTML**, **CSS**, **JavaScript**, **SQL**, **PostgreSQL**,  y herramientas orientadas al desarrollo, prueba y despliegue de software.
 
 Mi enfoque de trabajo se caracteriza por construir proyectos con una estructura clara, separando responsabilidades entre **frontend**, **backend**, **capa de datos**, **entidades**, **lógica de negocio**, **utilidades** y documentación. Esta organización me ha permitido fortalecer mi criterio técnico y avanzar hacia un perfil cada vez más profesional dentro del desarrollo de software.
 
