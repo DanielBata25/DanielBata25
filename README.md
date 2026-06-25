@@ -1,40 +1,33 @@
-# Daniel Felipe Bata Hernandez
+# Daniel Felipe Bata Hernández
 
-💻 Desarrollador apasionado por la programación. Me encanta crear experiencias interactivas y explorar nuevas tecnologías. Actualmente, trabajo en proyectos que combinan **JavaScript, C#,   Angular y SQL**, enfocándome en **desarrollo web, bases de datos y lógica de videojuegos**.  
+## 👨‍💻 Perfil profesional
 
+Desarrollador en formación como Tecnólogo en Análisis y Desarrollo de Software, con experiencia académica y práctica en la construcción de aplicaciones web, móviles y backend. Mi proceso se ha enfocado en el desarrollo de soluciones organizadas, funcionales y escalables, aplicando buenas prácticas de programación, separación por capas, manejo de bases de datos, consumo de servicios y documentación técnica.
 
-## 🎯 **Sobre mí:**  
-- 🚀 Siempre en busca de nuevos retos y aprendizaje.  
-- 🛠️ Experimentando con nuevas herramientas y tecnologías.  
-- 📊 Interesado en bases de datos y estructuras eficientes.  
+A lo largo de mis proyectos he trabajado con tecnologías como **C#**, **.NET**, **TypeScript**, **Angular**, **Ionic**, **HTML**, **CSS**, **JavaScript**, **SQL**, **PostgreSQL**, **Docker** y herramientas orientadas al desarrollo, prueba y despliegue de software.
 
+Mi enfoque de trabajo se caracteriza por construir proyectos con una estructura clara, separando responsabilidades entre **frontend**, **backend**, **capa de datos**, **entidades**, **lógica de negocio**, **utilidades** y documentación. Esta organización me ha permitido fortalecer mi criterio técnico y avanzar hacia un perfil cada vez más profesional dentro del desarrollo de software.
 
-## 🎯 **Educacion:**  
-- 📌 Tecnólogo en Análisis y Desarrollo de Software (SENA) (En Desarrollo).  
-- 📌Técnico en Programación de Software (I.E Técnico Superior).  
-- 📌 Bachiller (I.E Técnico Superior).  
+## 🚀 Experiencia y enfoque en proyectos
 
+He desarrollado y participado en proyectos académicos y prácticos como:
 
-## 📌 **Tecnologías y herramientas que utilizo:**  
-- 📌 HTML
-- 📌 CSS
-- 📌 PHP
-- 📌 JS
-- 📌 MYSQL
+* **Sistema de Inventario:** aplicación backend en C#, estructurada por capas como Business, Data, Entity y Utilities, aplicando lógica de negocio y organización modular.
+* **Componente React PCF – GanttSOGE:** componente construido con React, TypeScript y PCF para visualizar servicios en una vista tipo Gantt, integrando arquitectura orientada a componentes.
+* **Portal Agro-Comercial del Huila:** ecosistema académico dividido por responsabilidades, con frontend web en Angular, app móvil en Ionic/Angular, backend en .NET 8, servicios REST, autenticación, base de datos y documentación técnica.
+* **Back Tienda de Mascotas:** backend en C# organizado por capas, aplicando separación entre entidades, datos, lógica de negocio y utilidades.
+* **Proyecto Security y Software de Calidad:** proyectos orientados al análisis, pruebas, calidad del software, documentación, seguridad y estructuración de aplicaciones frontend/backend.
+* **Juego Arcade Memory:** proyecto web interactivo desarrollado con HTML, CSS, JavaScript y PHP, enfocado en lógica de videojuegos e interfaces dinámicas.
+* **Docker:** documentación y práctica sobre despliegue, instalación de entornos, uso de .NET Runtime, Nginx y preparación de aplicaciones para servidor.
 
-  
-## 📚 **Proyectos en los que estoy trabajando:**  
-🎵 Un juego de **piano interactivo** con almacenamiento de patrones musicales.  
-📝 Un sistema de **organización de palabras** con base de datos.  
-🌐 Desarrollo de una **página web para administrar salas de juego**.  
+## 🎓 Educación
 
-## 📫 **¡Hablemos!**  
-Si quieres colaborar en un proyecto o simplemente intercambiar ideas, contáctame en:  
-[GitHub](https://github.com/TU_USUARIO) | [LinkedIn](https://linkedin.com/in/TU_USUARIO) | 📩 **Correo:** batahernandez12345@gmail.com  
+* 📌 Tecnólogo en Análisis y Desarrollo de Software – SENA (en formación).
+* 📌 Técnico en Programación de Software – I.E. Técnico Superior.
+* 📌 Bachiller – I.E. Técnico Superior.
 
+## 📫 Contacto
 
-
-
-
-📫 **Contáctame:**  
-[GitHub](https://github.com/felipe123) | [LinkedIn](https://linkedin.com/in/felipe123)  
+* GitHub: [DanielBata25](https://github.com/DanielBata25)
+* Correo: **[batahernandez12345@gmail.com](mailto:batahernandez12345@gmail.com)**
+* LinkedIn: **pendiente por actualizar con el enlace oficial**
